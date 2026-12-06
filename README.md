@@ -6,7 +6,7 @@
 
 打开要使用这个 Skill 的项目，把下面这句话复制给你的 Agent：
 
-> 请从 https://github.com/zhangyushaonao/product-scroll-tour 获取完整的 `product-scroll-tour` Skill，按 README 安装到当前项目中你的客户端对应的技能目录（保留 `SKILL.md` 和 `ipa-beverage/`，不要覆盖现有安装），并核对文件后告诉我安装路径和用法，先不要运行示例或生成素材。
+> 请从 https://github.com/zhangyushaonao/product-scroll-tour 安装 `product-scroll-tour` 到当前项目，并告诉我怎么使用。
 
 ## 安装 Skill
 
