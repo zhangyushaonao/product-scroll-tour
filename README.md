@@ -2,15 +2,32 @@
 
 面向桌面端的酒水饮料商品导览 Skill。用浏览器的实际滚动串起六站商品海报，支持一键播放、暂停、手动接管和重播。每个新项目先确认包装、风格和六站内容，再制作场景小样与定格图。
 
-## 使用 Skill
+## 安装 Skill
 
-把整个目录放入支持 Agent Skills 的客户端项目级技能目录，保留 `SKILL.md`、`ipa-beverage/` 和它们的相对位置。以 Codex 为例，入口是 `.agents/skills/product-scroll-tour/SKILL.md`。不要只复制说明文件，工作流、模板和验证脚本都随 Skill 一同使用。
+下面以 **当前项目** 为例。在你准备制作商品导览的项目根目录里运行（需 Git，适用于 macOS / Linux / Windows Git Bash）：
+
+```sh
+skill_dir=.agents/skills/product-scroll-tour
+mkdir -p "$(dirname "$skill_dir")"
+git clone --depth 1 https://github.com/zhangyushaonao/product-scroll-tour.git "$skill_dir"
+```
+
+上面的路径适用于 [Codex](https://developers.openai.com/api/reference/cli) 和 [Gemini CLI](https://geminicli.com/docs/cli/skills/)。使用 [Claude Code](https://code.claude.com/docs/en/skills) 时，把第一行的路径换成 `.claude/skills/product-scroll-tour`。其他支持 Agent Skills 的客户端请使用对应的技能目录。
+
+也可以在 GitHub 点击 **Code → Download ZIP**，把解压后的整个目录重命名为 `product-scroll-tour`，放进上述技能目录。这种方式不包含嵌套的 `.git`，适合把 Skill 一起提交到你的项目仓库。不论哪种方式，确认 `SKILL.md` 就在 `product-scroll-tour/` 下一层，旁边是 `ipa-beverage/`；不要只复制单个文件。
+
+重新打开目标项目或启动新会话，再输入：
 
 > 用 product-scroll-tour 做一份桌面端柠檬气泡水导览。先跟我确认包装、风格和六站内容，不要直接出图。
 
-## 运行示例
+## 模板与示例
 
-Bramble 是虚构的气泡饮示例，不是实际销售商品。需要 Node.js 22.12+（或较新的受支持 LTS）。
+- **IPA 六站模板**：`ipa-beverage/` 保留从 IPA 拆解出的六站叙事、滚动轨迹和定格节奏，可用于制作新的酒水饮料导览。本仓库不包含原版 IPA 网站或其素材。
+- **Bramble 可运行示例**：同一套模板预装了虚构气泡饮 Bramble 的六站配置和 8 张配套图。无需自行出图，下载后就能在本地体验自动导览。
+
+## 运行 Bramble 示例
+
+从**本仓库根目录**运行；如果你已经按上文安装 Skill，先进入安装目录。需要 Node.js 22.12+（或较新的受支持 LTS）和 npm。
 
 ```sh
 cd ipa-beverage/assets/site
@@ -18,7 +35,9 @@ npm ci
 npm run dev -- --host 127.0.0.1
 ```
 
-在终端给出的本地地址打开页面。点击播放，或在地址后加 `?tour=1`。模板配置与素材替换见 [模板说明](ipa-beverage/assets/site/README.md)。
+用桌面浏览器打开终端显示的本地地址。点击播放，或在地址后加 `?tour=1`。更换产品、文案和图片的方法见 [模板说明](ipa-beverage/assets/site/README.md)。
+
+在 `ipa-beverage/assets/site` 下还可以运行：
 
 ```sh
 npm run check
