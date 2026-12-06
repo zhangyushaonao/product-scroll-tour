@@ -1,0 +1,183 @@
+{
+  "mode": "demo",
+  "language": "en",
+  "brand": {
+    "name": "Bramble",
+    "category": "Botanical soda",
+    "product": "Citrus Tonic",
+    "note": "Bramble is a fictional drink concept. Photography and packaging are illustrative."
+  },
+  "palette": {
+    "paper": "#f2ecdc",
+    "paperDeep": "#e9dfc8",
+    "ink": "#27221b",
+    "accent": "#a82628"
+  },
+  "stations": [
+    {
+      "id": "poster",
+      "label": "Poster",
+      "title": [
+        "Bitter",
+        "Bright"
+      ],
+      "hold": 1.5,
+      "travel": 0,
+      "eyebrow": "Bramble Citrus Tonic",
+      "copy": "A botanical soda with a bright citrus edge."
+    },
+    {
+      "id": "story",
+      "label": "Story",
+      "title": [
+        "Wild by",
+        "nature"
+      ],
+      "hold": 0.65,
+      "travel": 1.5,
+      "eyebrow": "The drink",
+      "copy": "Bramble imagines the aperitif as a citrus soda. A burst of orange softens into leafy aromatics and a dry, sparkling finish.",
+      "specs": [
+        {
+          "label": "Style",
+          "value": "Botanical tonic"
+        },
+        {
+          "label": "Format",
+          "value": "Glass bottle"
+        },
+        {
+          "label": "Serve",
+          "value": "Chilled over ice"
+        }
+      ]
+    },
+    {
+      "id": "mouthfeel",
+      "label": "Mouthfeel",
+      "title": [
+        "The pour"
+      ],
+      "hold": 0.65,
+      "travel": 1.5,
+      "eyebrow": "Mouthfeel",
+      "copy": "Fine bubbles lift the orange aroma. The first sip feels brisk, with a lightly bitter edge that makes the finish feel clean.",
+      "caption": "Sparkling tonic over ice"
+    },
+    {
+      "id": "flavor",
+      "label": "Flavor",
+      "title": [
+        "Three notes"
+      ],
+      "hold": 0.65,
+      "travel": 2.05,
+      "eyebrow": "Flavor notes",
+      "copy": "Tasting impressions",
+      "notes": [
+        {
+          "title": "Bitter orange",
+          "copy": "Bright, fragrant opening.",
+          "asset": "orange"
+        },
+        {
+          "title": "Garden herbs",
+          "copy": "A cool, green middle.",
+          "asset": "herb"
+        },
+        {
+          "title": "Dry citrus",
+          "copy": "A clean snap of zest.",
+          "asset": "finish"
+        }
+      ]
+    },
+    {
+      "id": "lineup",
+      "label": "Lineup",
+      "title": [
+        "The bottle"
+      ],
+      "hold": 0.55,
+      "travel": 2.05,
+      "eyebrow": "Packaging",
+      "copy": "One bottle, shown with a close-up of its label.",
+      "package": {
+        "label": "Citrus Tonic",
+        "detail": "Glass bottle · concept packaging"
+      },
+      "additional": [],
+      "detail": {
+        "asset": "label",
+        "caption": "Label detail"
+      }
+    },
+    {
+      "id": "pairing",
+      "label": "Pairing",
+      "title": [
+        "Supper",
+        "in the sun"
+      ],
+      "hold": 0.5,
+      "travel": 0.65,
+      "eyebrow": "At the table",
+      "copy": "Pour it cold with charred chicken, chili oil and a handful of fresh herbs. The dry citrus finish cuts through the richness."
+    }
+  ],
+  "assets": {
+    "hero": {
+      "kind": "subject",
+      "file": "media/bramble/bottle.webp",
+      "alt": "Bramble Citrus Tonic amber bottle with a cream and red label",
+      "width": 324,
+      "height": 1300,
+      "bounds": [
+        0.013,
+        0.003,
+        0.974,
+        0.994
+      ]
+    },
+    "pour": {
+      "kind": "mouthfeel",
+      "file": "media/bramble/pour.webp",
+      "alt": "Amber tonic pouring into a ribbed glass with ice"
+    },
+    "orange": {
+      "kind": "tasting-note",
+      "file": "media/bramble/orange.webp",
+      "alt": ""
+    },
+    "herb": {
+      "kind": "tasting-note",
+      "file": "media/bramble/herb.webp",
+      "alt": ""
+    },
+    "finish": {
+      "kind": "tasting-note",
+      "file": "media/bramble/finish.webp",
+      "alt": ""
+    },
+    "glass": {
+      "kind": "liquid",
+      "file": "media/bramble/glass.webp",
+      "alt": "Amber sparkling tonic in a tall glass with ice"
+    },
+    "label": {
+      "kind": "pack-detail",
+      "file": "media/bramble/label.webp",
+      "alt": "Close-up of the cream Bramble Citrus Tonic label"
+    },
+    "pairing": {
+      "kind": "pairing",
+      "file": "media/bramble/pairing.webp",
+      "alt": "Charred flatbread, chili and fresh herbs on a warm red tablecloth"
+    }
+  },
+  "pairingBottle": {
+    "left": 70,
+    "bottom": 10,
+    "height": 78
+  }
+}

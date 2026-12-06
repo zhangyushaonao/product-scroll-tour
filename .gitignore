@@ -1,0 +1,13 @@
+.DS_Store
+.AppleDouble
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+*.pem
+*.key
+tool-evidence/
+evidence/
+tour-guide.json
+tour-work.json

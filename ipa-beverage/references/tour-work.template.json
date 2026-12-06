@@ -1,0 +1,254 @@
+{
+  "brief": "",
+  "gaps": [],
+  "assets": {
+    "hero": {
+      "kind": "subject",
+      "status": "pending",
+      "rights": "",
+      "visualCheck": "",
+      "source": "",
+      "sha256": ""
+    },
+    "pour": {
+      "kind": "mouthfeel",
+      "status": "pending",
+      "rights": "",
+      "visualCheck": "",
+      "source": "",
+      "sha256": ""
+    },
+    "orange": {
+      "kind": "tasting-note",
+      "status": "pending",
+      "rights": "",
+      "visualCheck": "",
+      "source": "",
+      "sha256": ""
+    },
+    "herb": {
+      "kind": "tasting-note",
+      "status": "pending",
+      "rights": "",
+      "visualCheck": "",
+      "source": "",
+      "sha256": ""
+    },
+    "finish": {
+      "kind": "tasting-note",
+      "status": "pending",
+      "rights": "",
+      "visualCheck": "",
+      "source": "",
+      "sha256": ""
+    },
+    "glass": {
+      "kind": "liquid",
+      "status": "pending",
+      "rights": "",
+      "visualCheck": "",
+      "source": "",
+      "sha256": ""
+    },
+    "pairing": {
+      "kind": "pairing",
+      "status": "pending",
+      "rights": "",
+      "visualCheck": "",
+      "source": "",
+      "sha256": ""
+    },
+    "label": {
+      "kind": "pack-detail",
+      "status": "pending",
+      "rights": "",
+      "visualCheck": "",
+      "source": "",
+      "sha256": ""
+    }
+  },
+  "claims": [],
+  "review": {
+    "mode": "",
+    "record": "",
+    "style": ""
+  },
+  "stations": {
+    "poster": {
+      "status": "pending",
+      "revision": "",
+      "question": "",
+      "focus": "",
+      "trajectory": "",
+      "holdReason": "",
+      "boards": {
+        "desktop": ""
+      }
+    },
+    "story": {
+      "status": "pending",
+      "revision": "",
+      "question": "",
+      "focus": "",
+      "trajectory": "",
+      "holdReason": "",
+      "boards": {
+        "desktop": ""
+      }
+    },
+    "mouthfeel": {
+      "status": "pending",
+      "revision": "",
+      "question": "",
+      "focus": "",
+      "trajectory": "",
+      "holdReason": "",
+      "boards": {
+        "desktop": ""
+      }
+    },
+    "flavor": {
+      "status": "pending",
+      "revision": "",
+      "question": "",
+      "focus": "",
+      "trajectory": "",
+      "holdReason": "",
+      "boards": {
+        "desktop": ""
+      }
+    },
+    "lineup": {
+      "status": "pending",
+      "revision": "",
+      "question": "",
+      "focus": "",
+      "trajectory": "",
+      "holdReason": "",
+      "boards": {
+        "desktop": ""
+      }
+    },
+    "pairing": {
+      "status": "pending",
+      "revision": "",
+      "question": "",
+      "focus": "",
+      "trajectory": "",
+      "holdReason": "",
+      "boards": {
+        "desktop": ""
+      }
+    }
+  },
+  "prototype": {
+    "status": "pending",
+    "notes": "",
+    "evidence": "",
+    "stations": [
+      "flavor",
+      "lineup",
+      "pairing"
+    ],
+    "revisions": {
+      "flavor": "",
+      "lineup": "",
+      "pairing": ""
+    }
+  },
+  "acceptance": {
+    "stations": {
+      "poster": {
+        "status": "pending",
+        "notes": "",
+        "evidence": "",
+        "revision": "",
+        "screenshots": {
+          "desktop": ""
+        }
+      },
+      "story": {
+        "status": "pending",
+        "notes": "",
+        "evidence": "",
+        "revision": "",
+        "screenshots": {
+          "desktop": ""
+        }
+      },
+      "mouthfeel": {
+        "status": "pending",
+        "notes": "",
+        "evidence": "",
+        "revision": "",
+        "screenshots": {
+          "desktop": ""
+        }
+      },
+      "flavor": {
+        "status": "pending",
+        "notes": "",
+        "evidence": "",
+        "revision": "",
+        "screenshots": {
+          "desktop": ""
+        }
+      },
+      "lineup": {
+        "status": "pending",
+        "notes": "",
+        "evidence": "",
+        "revision": "",
+        "screenshots": {
+          "desktop": ""
+        }
+      },
+      "pairing": {
+        "status": "pending",
+        "notes": "",
+        "evidence": "",
+        "revision": "",
+        "screenshots": {
+          "desktop": ""
+        }
+      }
+    },
+    "checks": {
+      "continuity": {
+        "status": "pending",
+        "notes": "",
+        "evidence": ""
+      },
+      "sharedScroll": {
+        "status": "pending",
+        "notes": "",
+        "evidence": ""
+      },
+      "dwell": {
+        "status": "pending",
+        "notes": "",
+        "evidence": ""
+      },
+      "controls": {
+        "status": "pending",
+        "notes": "",
+        "evidence": ""
+      },
+      "reducedMotion": {
+        "status": "pending",
+        "notes": "",
+        "evidence": ""
+      },
+      "missingMedia": {
+        "status": "pending",
+        "notes": "",
+        "evidence": ""
+      },
+      "buildAndResources": {
+        "status": "pending",
+        "notes": "",
+        "evidence": ""
+      }
+    }
+  }
+}
