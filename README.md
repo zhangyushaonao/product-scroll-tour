@@ -2,7 +2,15 @@
 
 面向桌面端的酒水饮料商品导览 Skill。用浏览器的实际滚动串起六站商品海报，支持一键播放、暂停、手动接管和重播。每个新项目先确认包装、风格和六站内容，再制作场景小样与定格图。
 
+## 一句话安装（发给 Agent）
+
+打开要使用这个 Skill 的项目，把下面这句话复制给你的 Agent：
+
+> 请从 https://github.com/zhangyushaonao/product-scroll-tour 获取完整的 `product-scroll-tour` Skill，按 README 安装到当前项目中你的客户端对应的技能目录（保留 `SKILL.md` 和 `ipa-beverage/`，不要覆盖现有安装），并核对文件后告诉我安装路径和用法，先不要运行示例或生成素材。
+
 ## 安装 Skill
+
+### 手动安装
 
 下面以 **当前项目** 为例。在你准备制作商品导览的项目根目录里运行（需 Git，适用于 macOS / Linux / Windows Git Bash）：
 
